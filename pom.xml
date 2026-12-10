@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.automationplatform</groupId>
-    <artifactId>NewPagesWithParameters</artifactId>
+    <artifactId>AndroidMobileProject</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -17,7 +17,7 @@
         <allure.version>2.24.0</allure.version>
 
         <env>production</env>
-        <browser>edge</browser>
+        <browser>chrome</browser>
 
         <!-- podrazumevani TestNG fajl, može da se pregazi sa -DsuiteXmlFile=... -->
         <suiteXmlFile>Suites/TestNgAllPages.xml</suiteXmlFile>
