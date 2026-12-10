@@ -21,12 +21,12 @@ public class BrowserOptions {
             options.addArguments("--start-maximized");
         }
 
-        String os = System.getProperty("os.name").toLowerCase();
+        /*String os = System.getProperty("os.name").toLowerCase();
 
         if (os.contains("win")) {
             options.addArguments("--remote-debugging-port=9222");
             options.addArguments("--user-data-dir=C:/temp/chrome-profile");
-        }
+        }*/
 
         return options;
     }
